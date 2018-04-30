@@ -35,4 +35,4 @@ Age Verification Pop-Up Configuration:
 
 ![mage-2-avp-10.png](https://store.setubridge.com/media/catalog/product/m/a/mage-2-avp-10.png)
 
-## Demo & Installation Guide : https://store.setubridge.com/age-verification-pop-up-magento-2.html
+## Demo & Installation Guide : [Age Verification Pop Up Magento® 2 Extension](https://store.setubridge.com/age-verification-pop-up-magento-2.html)
